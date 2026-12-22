@@ -1,134 +1,203 @@
-<table>
-  <tr>
- <!--   <td width="15%">
-  <img src="https://github.com/Amariya-612/portfolio/blob/main/pop.png?raw=true" alt="Amariya Tesfaw" width="220" style="border-radius: 12px;" />-->
-    </td>
-    <td width="70%">
-<img
-  src="./Aman.svg"
-  width="900"
-  alt="Network Engineering | Front-End Development | Information Systems Student"
-/>
+
+<div align="center">
+
+  <img src="./Aman.svg" width="900" alt="Amariya Tesfaw - Front-End Engineer" />
+
+  <p>
+    <strong>Front-End Engineer | Full-Stack Web Developer | Information Systems Student</strong>
+  </p>
+
+  <p>
+    Building responsive, accessible, and secure digital experiences.
+  </p>
+
+  <a href="https://www.linkedin.com/in/amariya-tesfaw/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/amariya_612/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram" />
+  </a>
+  <a href="https://t.me/Amariya2" target="_blank">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="45" alt="Telegram" />
+  </a>
+  <a href="https://github.com/Amariya-612" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" />
+  </a>
 
 </div>
- <p align="center">
-  <a href="https://www.linkedin.com/in/amariya-tesfaw/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="45" />
-  </a>
-  <a href="https://www.instagram.com/amariya_612/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="45" />
-  </a>
-  <a href="https://t.me/Amariya2" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="45" />
-  </a>
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Amariya Tesfaw**, an Information Systems undergraduate at Hawassa University and a Gebeya-certified Front-End Developer.
+
+I specialize in building responsive, accessible, and interactive web applications using modern frontend technologies.
+
+My interests and technical background include:
+
+- 💻 Front-End Development and UI/UX Design.
+- 🌐 Full-Stack Web Application Development.
+- 🔐 Web Application and Network Security.
+- 📊 Interactive Dashboards and Data Visualization.
+- 🌍 Enterprise Networking and IT Infrastructure.
+
+I'm continuously expanding my knowledge of React, Next.js, and modern application development while strengthening my networking and infrastructure skills.
+
+---
+
+## 🛠️ Technical Skills
+
+### Front-End Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs" />
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,mysql" />
+</p>
+
+- PHP 8
+- MySQL / MariaDB
+- PDO Prepared Statements
+- JSON API Endpoints
+- Session Authentication
+- REST-style API integration
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,netlify,canva" />
+</p>
+
+- Chart.js
+- Typed.js
+- AOS Animation
+- Bootstrap 5
+
+### Networking & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux" />
+</p>
+
+- TCP/IP, HTTP, DNS and DHCP
+- IPv4 / IPv6 Addressing
+- Routing and Switching
+- VLANs and Inter-VLAN Routing
+- STP, OSPF and EIGRP
+- VPN and Network Security
+- Cisco Packet Tracer
+- Huawei eNSP
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Personal Finance Tracker
+**Full-Stack Web Application**
+
+Technologies: PHP 8, MySQL, Bootstrap 5, JavaScript, Chart.js.
+
+- Developed a modular MVC-based finance management application.
+- Implemented transaction management and monthly budgeting.
+- Integrated interactive financial dashboards and charts.
+- Applied PDO prepared statements, bcrypt, CSRF protection and XSS prevention.
+- Implemented CSV export and authenticated JSON endpoints.
+
+### 2. Personal Developer Portfolio & Project Manager
+
+Technologies: HTML5, CSS3, JavaScript, Typed.js, AOS, JSON.
+
+- Designed and deployed a responsive developer portfolio.
+- Implemented dynamic typing animations and scroll-triggered transitions.
+- Developed a client-side project management interface.
+- Integrated a dynamic JSON-based project system.
+
+### 3. Clinical Appointment Booking System
+
+Technologies: HTML5, CSS3, JavaScript, Netlify.
+
+- Developed a multi-page healthcare appointment booking interface.
+- Implemented interactive login and registration modals.
+- Added client-side form validation and booking confirmation.
+- Designed responsive layouts for different screen sizes.
+
+### 4. Small Office Segmented Network Design
+
+Technologies: Cisco Packet Tracer, VLANs, Inter-VLAN Routing.
+
+- Designed a three-department network for Admin, Finance and Customer departments.
+- Implemented VLAN segmentation (10, 20 and 30).
+- Configured Router-on-a-Stick inter-VLAN routing.
+- Documented network topology and IP addressing plans.
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Information Systems**
+
+Hawassa University, Ethiopia
+
+2023 – Present
+
+CGPA: 3.09 / 4.00
+
+Relevant Coursework:
+- Object-Oriented Programming
+- Internet Programming
+- Database Systems
+- Computer Networks
+- Information Systems Security
+- System Analysis and Design
+- Enterprise Systems
+- Fundamentals of Artificial Intelligence
+- Introduction to Machine Learning
+
+---
+
+## 📜 Training & Certifications
+
+| Certification | Institution |
+|---|---|
+| Junior Front-End Web Development | Gebeya |
+| Networking Basics | Cisco Networking Academy |
+| HCIA-Datacom | Huawei ICT Academy |
+
+---
+
+## 🌱 Currently Expanding My Knowledge
+
+- React.js and Next.js
+- Advanced Front-End Architecture
+- Application Security
+- Enterprise Network Security
+- Modern Web Application Development
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, technology enthusiasts, and professionals to learn, collaborate, and build meaningful digital solutions.
+
+<p align="center">
   <a href="mailto:amariyatesfaw@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" width="45" />
-  </a></p>
-    </td>
-  </tr>
-</table>
-
-### 👨‍💻 About Me
-I'm an Information Systems student at Hawassa University focusing on network engineering and front-end development...
-I enjoy learning by building practical projects, from configuring networks in Cisco Packet Tracer to creating responsive websites.
-
-* 🎓 B.Sc. Information Systems — **Hawassa University**
-* 🌐 Focused on **Network Engineering & Infrastructure**
-* 💻 Interested in **Front-End Web Development**
-* 🔧 Hands-on experience with **Cisco Packet Tracer**
-* 🏢 Interested in **enterprise network environments**
-* 📚 Continuously learning networking, web development and AI
-* 🤝 Strong communication, presentation, teamwork, and time-management skills
-
----
-<h1><center>Technical Skills</center></h1><br>
-<h1><center>🌐 Networking & Infrastructure</center></h1>
-
-<p align="center"> <img src="https://img.shields.io/badge/Network%20Engineering-0A66C2?style=for-the-badge"/> <img src="https://img.shields.io/badge/Routing%20%26%20Switching-1F6FEB?style=for-the-badge"/> <img src="https://img.shields.io/badge/VLAN-FF6B35?style=for-the-badge"/> <img src="https://img.shields.io/badge/STP-6F42C1?style=for-the-badge"/> <img src="https://img.shields.io/badge/OSPF-198754?style=for-the-badge"/> <img src="https://img.shields.io/badge/EIGRP-F39C12?style=for-the-badge"/> </p>
-
-<p align="center"> <img src="https://img.shields.io/badge/DHCP-007ACC?style=for-the-badge"/> <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge"/> <img src="https://img.shields.io/badge/IPv4%20%2F%20IPv6-555555?style=for-the-badge"/> <img src="https://img.shields.io/badge/VPN-8E44AD?style=for-the-badge"/> <img src="https://img.shields.io/badge/Wireless%20Security-2C3E50?style=for-the-badge"/> </p>
-
-<h1> <center>💻 Front-End Development</center></h1>
-
-<p align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,php,bootstrap,react,nextjs" height="48" alt="Frontend Skills"/> </p>
-
-<p align="center"> <img src="https://img.shields.io/badge/Responsive%20Design-333333?style=for-the-badge"/> <img src="https://img.shields.io/badge/UI%20%2F%20UX-FF61F6?style=for-the-badge"/> </p>
-
-<h1><center>🔧 Tools & Platforms</center></h1>
-
-<p align="center"> <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva" height="48" alt="Tools"/> </p>
-
-<p align="center"> <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge"/> <img src="https://img.shields.io/badge/Huawei%20eNSP-FF0000?style=for-the-badge"/> </p>
-
----
-### 📚 Currently Learning
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Advanced%20Networking-0A66C2?style=for-the-badge"/> <img src="https://img.shields.io/badge/Enterprise%20Infrastructure-1F6FEB?style=for-the-badge"/> <img src="https://img.shields.io/badge/VPN%20Configuration-8E44AD?style=for-the-badge"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Wireless%20Security-198754?style=for-the-badge"/> <img src="https://img.shields.io/badge/WPA2%20%2F%20WPA3-FF6B35?style=for-the-badge"/> <img src="https://img.shields.io/badge/802.1X-555555?style=for-the-badge"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Secure%20Remote%20Access-6F42C1?style=for-the-badge"/> <img src="https://img.shields.io/badge/Front--End%20Development-1572B6?style=for-the-badge"/> <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge"/>
-
-</p>
-
-## 🤝 Soft Skills
-
-* 🗣️ Communication
-* 🎤 Presentation Skills
-* 🤝 Team Collaboration
-* ⏱️ Time Management
-* 💡 Problem Solving
-* 📖 Continuous Learning
-
----
-
-## 🌍 Languages
-
-* 🇪🇹 **Amharic** — Native
-* 🇬🇧 **English** — B2
-
----
-## 📊 GitHub Statistics
-
-<!--<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Amariya-612&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>-->
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amariya-612&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<!--<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amariya-612&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>-->
-
-### 📫 Let's Connect
-  <a href="https://www.linkedin.com/in/amariya-tesfaw/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="45" />
+    📧 Email Me
   </a>
-  <a href="https://www.instagram.com/amariya_612/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="45" />
+  &nbsp; | &nbsp;
+  <a href="https://www.linkedin.com/in/amariya-tesfaw/">
+    LinkedIn
   </a>
-  <a href="https://t.me/Amariya2" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="45" />
-  </a>
-  <a href="mailto:amariyatesfaw@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" width="45" />
+  &nbsp; | &nbsp;
+  <a href="https://github.com/Amariya-612">
+    GitHub
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>🌐 Building networks. 💻 Building the web. 🚀 Building the future.</b>
-</p>
-
-<p align="center">
-  Thanks for visiting my profile! ⭐
+  <i>Building skills. Creating solutions. Growing through technology. 🚀</i>
 </p>
